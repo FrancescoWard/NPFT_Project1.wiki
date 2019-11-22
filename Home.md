@@ -1,1 +1,5 @@
 # NPFT Project1 wiki
+
+Initially, we tried to find a Standard Object in Salesforce that we could use as our object for appointments. We tried to use the Event object, but found that we could not add any new Fields and Relationships to it. We also tried to use the Opportunity object, but found that we could not add new Master-Detail Relationships to it. After finding no other Standard Objects that appeared to have the outlines of what we would want in an Appointment object, we decided to create a custom object for appointments.
+
+Similarly, we initially debated using different User permission sets to differentiate between Doctors and Customers. But after finding that we could not create Master-Detail Relationships with Users, we decided to create custom objects for the Doctors and Customers as well.
