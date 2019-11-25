@@ -1,4 +1,10 @@
-renamed the **opportunities** object to **appointment**:
+# Office (custom object)
 
-Reason:
-this is the standard object that best fit our needs
+fields:
+* Street
+* City
+* State
+* County
+* Zip code
+* Full Address
+* Number of Resident Doctors
