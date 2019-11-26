@@ -23,6 +23,7 @@ fields:
 * Phone Number
 * Sex
 * Specialty
+* User (Lookup)
 
 
 # Office Location
