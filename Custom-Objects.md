@@ -10,7 +10,8 @@ fields:
 * Number of Resident Doctors
 
 # Residence (custom object)
-thee
+Junction object created to allow one doctor to have offices in many locations.
+
 fields:
 * Doctor (Master-Detail relationship with Doctor)
 * Office Location (Master-Detail relationship with Office Location)
