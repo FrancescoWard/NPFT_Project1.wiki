@@ -1,4 +1,4 @@
-# Office (custom object)
+# Office Location (custom object)
 
 fields:
 * Street
@@ -8,6 +8,12 @@ fields:
 * Zip code
 * Full Address
 * Number of Resident Doctors
+
+# Residence (custom object)
+thee
+fields:
+* Doctor (Master-Detail relationship with Doctor)
+* Office Location (Master-Detail relationship with Office Location)
 
 # Customer (custom object)
 
