@@ -1,3 +1,16 @@
+# 26 November 19
+Jonathan:
+Worked on superbadges.
+
+Bailey:
+Finished superbadges.
+
+Ben:
+Finished superbadges, created manifest and pushed source to GitHub.
+
+Francesco:
+Worked on superbadges.
+
 # 27 November 19
 
 Jonathan :
