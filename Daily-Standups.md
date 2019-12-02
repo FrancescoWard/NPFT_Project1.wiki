@@ -26,3 +26,17 @@ Ben looked into creating users for the doctor community. Since we don't want doc
 
 Francesco :
 Worked on customer page with Jonathan to display records of users on the landing page. Worked on superbadges. Asked for help from Ben and Bailey on superbadges work.
+
+# 2 December 2019
+
+Bailey:
+Finished pre-requisites for Security Specialist superbadge; working on VisualForce for view appointments on Doctor community.
+
+Jonathan:
+Finished superbadges.
+
+Ben:
+Cloned System Administrator profile on original org to keep field-level visibility settings on individual orgs and put profile in package.xml file; exported test data. Opened pull request with final package.xml file to finish creation of individual orgs.
+
+Francesco:
+Approved Ben's pull request and worked on superbadges.
