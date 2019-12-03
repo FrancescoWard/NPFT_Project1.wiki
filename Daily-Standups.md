@@ -44,7 +44,7 @@ Approved Ben's pull request and worked on superbadges.
 # 3 December 2019
 
 Ben:
-Paired programmingabout our in class exercise.  
+Paired programming regarding our in class exercise.  
 
 Bailey:
 Wireframe with Jonathan. Approved pull request for Ben's branch to be merged into master.
