@@ -40,3 +40,17 @@ Cloned System Administrator profile on original org to keep field-level visibili
 
 Francesco:
 Approved Ben's pull request and worked on superbadges.
+
+# 3 December 2019
+
+Ben:
+Paired programmingabout our in class exercise.  
+
+Bailey:
+Wireframe with Jonathan. Approved pull request for Ben's branch to be merged into master.
+
+Jonathan:
+We worked with pair programming and test driven development for in class homework. Worked on the wireframes for Project1.
+
+Francesco:
+Approved Ben's pull request and worked with Ben on pair programming for in class homework.
