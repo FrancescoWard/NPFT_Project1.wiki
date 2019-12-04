@@ -54,3 +54,17 @@ We worked with pair programming and test driven development for in class homewor
 
 Francesco:
 Approved Ben's pull request and worked with Ben on pair programming for in class homework.
+
+# 4 December 2019
+
+Ben:
+Found a way to enable a contact as a user and give them a community license. We are in the process of using this feature for Doctors.
+
+Bailey:
+Made new users with Apex/Visualforce Community. 
+
+Jonathan:
+Worked on creating visualforce pages with controllers for them to access the Customer portal. We worked on displaying doctors and filtering data. We will continue our effort on this. 
+
+Francesco:
+Worked with Jonathan on Visualforce page. 
