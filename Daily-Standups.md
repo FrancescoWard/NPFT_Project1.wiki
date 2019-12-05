@@ -68,3 +68,17 @@ Worked on creating visualforce pages with controllers for them to access the Cus
 
 Francesco:
 Worked with Jonathan on Visualforce page. 
+
+# 5 dec 19
+
+Ben:
+Figured out how to create communities for our doctor community. Started on making a class that generates test data for our orgs. Which makes it easier than importing from a json file.
+
+Bailey:
+Working on creating community users for doctors
+
+Jonathan:
+Francesco and I got the Doctor search set up on the landing page.
+
+Francesco:
+Worked with Jonathan on the landing page to filter by doctor preference.
