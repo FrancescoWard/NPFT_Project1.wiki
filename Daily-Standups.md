@@ -82,3 +82,17 @@ Francesco and I got the Doctor search set up on the landing page.
 
 Francesco:
 Worked with Jonathan on the landing page to filter by doctor preference.
+
+# 6 December 19
+
+Ben:
+Yesterday Bailey and I finished the test data factory and a bit ago figured out the issue with creating our customer users. New version of test data factory to push at some point. Made first visualforce page for info about doctors.
+
+Bailey:
+Paired programming with Ben.
+
+Jonathan:
+Yesterday Francesco and I set up the Appointment view with filters working, also worked on scheduling appointments and finished setting up looking-up doctors.
+
+Francesco:
+Worked with Jonathan on pair programming for 3 pages Jonathan mentioned.
