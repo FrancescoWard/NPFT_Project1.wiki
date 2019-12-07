@@ -1,4 +1,4 @@
-# NPFT Project1 wiki
+# NPFT Project 1 Wiki
 Welcome to the NPFT Project 1 Wiki!
 
 Our Project was to create two Salesforce communities for Southern Heart, an insurance company. The first community was a community for customers of Southern Heart where they could log in, search for doctors and filter them by gender, the languages they speak fluently, and their specialty, request an appointment with a doctor, and view the status of their appointments. The second community was a community for doctors in the Southern Heart network where they could log in, view their appointment requests, accept or reject an appointment request, and view their upcoming appointments.
