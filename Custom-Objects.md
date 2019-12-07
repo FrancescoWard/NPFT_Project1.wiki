@@ -21,6 +21,8 @@ fields:
 # Doctor
 
 fields:
+* Account (Lookup)
+* Contact (Lookup)
 * Doctor Name
 * Email
 * Languages Spoken
@@ -49,7 +51,7 @@ fields:
 * Office Location (Master-Detail relationship with Office Location)
 
 # Appointments
-This object describes each appointment between a doctor and a customer
+This object describes each appointment between a doctor and a customer.
 
 fields:
 * Start time
