@@ -1,1 +1,5 @@
-HEre
+For the Customer Community, allowing users to self-register is not a problem. However, because we did not want anyone to be able to register themselves as a doctor in the Doctor Community, we decided not to enable self-registration.
+
+Creating community users for the community without self-registration was a bit of a challenge. To accomplish this, we added an action to the Doctor record page in the Southern Heart app that enables a doctor as a community user. This action used a VisualForce page we created (force-app/main/default/pages/EnableDoctorCommunityUser.page) and an associated custom controller (force-app/main/default/pages/EnableDoctorCommunityUserController.cls).
+
+In order to create a community user in Salesforce, the user performing the creation must first have a role assigned. Next, the record that is being elevated to a community user must have an associated contact and account; we associated each doctor record with the Doctor account and a contact with the same information as the doctor record in our test data factory. With these requirements satisfied, we were able to use the custom controller to create the community user.
