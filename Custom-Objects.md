@@ -21,6 +21,7 @@ fields:
 * Middle Initial
 * Last Name
 * Full Name
+* Full Address
 * User (Lookup)
 * City
 * Country
