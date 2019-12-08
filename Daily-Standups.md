@@ -96,3 +96,16 @@ Yesterday Francesco and I set up the Appointment view with filters working, also
 
 Francesco:
 Worked with Jonathan on pair programming for 3 pages Jonathan mentioned.
+
+# 8 December 19
+Ben :
+Friday was last time we did standup so since then we had 2 visualforce pages completed. 
+
+Jonathan:
+Since friday appointment scheduler with controller and visualforce page for it was completed.
+
+Francesco:
+expand details on Listview with more than just the name of the doctor for customer appointment
+
+Bailey:
+Updated wiki and furthered visualforce details for pages.
