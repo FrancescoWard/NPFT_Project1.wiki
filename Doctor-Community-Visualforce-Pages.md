@@ -1,3 +1,5 @@
+https://finalnpft-developer-edition.na174.force.com/Doctor/s/
+
 **Doctor Details Page**
 This page shows the information of the Doctor currently logged.
 
