@@ -1,3 +1,5 @@
+https://finalnpft-developer-edition.na174.force.com/Customer/s/
+
 **Customer Appointments page:**
 - displays doctor name, appointment start time and status
 
