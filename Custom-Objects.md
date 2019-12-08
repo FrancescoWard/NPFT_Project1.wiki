@@ -26,6 +26,7 @@ fields:
 * City
 * Country
 * Street Address
+* State
 * Zip/Postal code
 * Age
 * Sex
@@ -38,7 +39,9 @@ fields:
 * Contact (Lookup)
 * Doctor Name
 * Email
+* First Name
 * Languages Spoken
+* Last Name
 * Phone Number
 * Sex
 * Specialty
@@ -54,7 +57,7 @@ fields:
 * County
 * Zip code
 * Full Address
-* Number of Resident Doctors
+* Number of Resident Doctors (Roll-up summary of Residence objects)
 
 # Residence
 Junction object created to allow one doctor to have offices in many locations.
