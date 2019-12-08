@@ -2,6 +2,18 @@ Initially, we tried to find a Standard Object in Salesforce that we could use as
 
 Similarly, we initially debated using different User permission sets to differentiate between Doctors and Customers. But after finding that we could not create Master-Detail Relationships with Users, we decided to create custom objects for the Doctors and Customers as well.
 
+
+# Appointments
+This object describes each appointment between a doctor and a customer.
+
+fields:
+* Start time
+* End time
+* Status (picklist)
+* Description
+* Doctor (Master-Detail relationship with Doctor)
+* Customer (Master-Detail relationship with Customer)
+
 # Customer
 
 fields:
@@ -49,15 +61,4 @@ Junction object created to allow one doctor to have offices in many locations.
 fields:
 * Doctor (Master-Detail relationship with Doctor)
 * Office Location (Master-Detail relationship with Office Location)
-
-# Appointments
-This object describes each appointment between a doctor and a customer.
-
-fields:
-* Start time
-* End time
-* Status (picklist)
-* Description
-* Doctor name (Master-Detail relationship with Doctor)
-* Customer name (Master-Detail relationship with Customer)
 
