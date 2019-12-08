@@ -1,8 +1,8 @@
-Customer Appointments page:
+**Customer Appointments page:**
 - displays doctor name, appointment start time and status
 
-Customer Info Controller page:
+**Customer Info Controller page:**
 - displays customer age, city, country, lastname and firstname
 
-Customer Page:
+**Customer Page:**
 - displays doctor name, specialty, sex, languages and email
