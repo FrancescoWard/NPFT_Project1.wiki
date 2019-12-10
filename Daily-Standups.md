@@ -109,3 +109,17 @@ expand details on Listview with more than just the name of the doctor for custom
 
 Bailey:
 Updated wiki and furthered visualforce details for pages.
+
+# 9 December 19:
+
+Ben :
+Finished project yesterday. Did extensive coding and deploying to orgs in coordination with Jonathan. Pushed our final version of project 1 to Github. 
+
+Bailey :
+We finished the project. Updated the wiki so all documentation should be good. Started working on our presentation. Tested the Doctor side of the community.
+
+Jonathan :
+Finished project, did extensive coding in response to final errors encountered during last stages of project. Merged everything to master branch and worked on presentation.
+
+Francesco :
+Finished project did extreme programming with Jonathan. Tested the customer side of the community. Worked on presentation today.
