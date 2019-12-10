@@ -123,3 +123,17 @@ Finished project, did extensive coding in response to final errors encountered d
 
 Francesco :
 Finished project did extreme programming with Jonathan. Tested the customer side of the community. Worked on presentation today.
+
+# 10 December 19:
+
+Ben:
+Practiced presentation.
+
+Bailey:
+Practiced presentation.
+
+Jonathan:
+Practiced presentation.
+
+Francesco:
+Practiced presentation.
